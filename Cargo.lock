@@ -93,9 +93,9 @@ checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
 
 [[package]]
 name = "highlandcows-isam"
-version = "0.5.7"
+version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "162ecb4115b46a20ecd155bd77c9ec81a1e2a7bd375e899e88195817e0bd9f96"
+checksum = "e1a3224a76b884d2fa8c137de32ef2396fc46ef90e2702053827c4379b5440e1"
 dependencies = [
  "bincode",
  "serde",
@@ -108,7 +108,6 @@ version = "0.1.1"
 dependencies = [
  "highlandcows-isam",
  "serde",
- "serde_json",
  "tempfile",
 ]
 
